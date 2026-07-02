@@ -1,0 +1,31 @@
+review,sentiment,processed_text,token_count
+The movie was fantastic with brilliant acting and a moving story,positive,movie fantastic brilliant acting moving story positive_signal positive_signal,8
+I loved the film because the characters felt real and inspiring,positive,loved film because character felt real inspir positive_signal positive_signal,9
+"Amazing direction, beautiful music, and a satisfying ending",positive,amaz direction beautiful music satisfy ending positive_signal positive_signal positive_signal,9
+The performance was excellent and the plot kept me engaged,positive,performance excellent plot kept engag positive_signal,6
+A wonderful movie with emotional scenes and strong dialogue,positive,wonderful movie emotional scene strong dialogue positive_signal positive_signal,8
+"Great pacing, clever writing, and memorable performances",positive,great pacing clever writ memorable performance positive_signal positive_signal positive_signal,9
+The film was enjoyable and the visuals were stunning,positive,film enjoyable visual stunn positive_signal positive_signal,6
+"I liked the story because it was warm, funny, and thoughtful",positive,liked story because warm funny thoughtful positive_signal positive_signal,8
+A masterpiece with powerful acting and a fresh screenplay,positive,masterpiece powerful acting fresh screenplay positive_signal positive_signal positive_signal,8
+"The movie delivered excitement, humor, and heart",positive,movie deliver excitement humor heart,5
+Beautifully made film with excellent background score,positive,beautiful made film excellent background score positive_signal,7
+The cast did a superb job and the ending was uplifting,positive,cast did superb job ending uplift positive_signal positive_signal,8
+I hated the movie because the plot was boring and predictable,negative,hated movie because plot boring predictable negative_signal negative_signal negative_signal,9
+The acting was terrible and the story made no sense,negative,acting terrible story made no sense negative_signal,7
+A dull film with weak characters and bad dialogue,negative,dull film weak character bad dialogue negative_signal negative_signal negative_signal,9
+The movie was painfully slow and completely disappointing,negative,movie painful slow complete disappoint negative_signal negative_signal negative_signal,8
+"Poor direction, confusing scenes, and an awful ending",negative,poor direction confus scene awful ending negative_signal negative_signal negative_signal,9
+The script was weak and the performances were lifeless,negative,script weak performance lifeles negative_signal negative_signal,6
+I did not enjoy the film because it was noisy and messy,negative,did not enjoy film because noisy messy negative_signal negative_signal,9
+The visuals looked cheap and the story felt empty,negative,visual look cheap story felt empty negative_signal negative_signal,8
+A bad movie with boring scenes and forgettable music,negative,bad movie boring scene forgettable music negative_signal negative_signal negative_signal,9
+The film wasted time with repetitive and irritating moments,negative,film wast time repetitive irritat moment negative_signal negative_signal negative_signal,9
+Terrible pacing and weak editing ruined the experience,negative,terrible pacing weak edit ruin experience negative_signal negative_signal negative_signal,9
+The movie failed to create emotion or interest,negative,movie fail create emotion interest negative_signal,6
+A charming and entertaining movie that made me smile,positive,charm entertain movie made smile positive_signal,6
+The story was predictable but still enjoyable and sweet,positive,story predictable still enjoyable sweet negative_signal positive_signal positive_signal,8
+The film had bad editing but the acting was strong,positive,film had bad edit acting strong negative_signal positive_signal,8
+A disappointing movie with a few good performances,negative,disappoint movie few good performance negative_signal positive_signal,7
+The music was nice but the plot was dull and weak,negative,music nice plot dull weak negative_signal negative_signal,7
+An inspiring film with honest emotions and good direction,positive,inspir film honest emotion good direction positive_signal positive_signal positive_signal,9

@@ -1,0 +1,53 @@
+{
+  "total_reviews": 30,
+  "train_reviews": 23,
+  "test_reviews": 7,
+  "vocabulary_size": 50,
+  "average_token_count": 7.8,
+  "metrics": {
+    "accuracy": 0.8571,
+    "macro_precision": 0.875,
+    "macro_recall": 0.875,
+    "macro_f1": 0.8571,
+    "per_class": {
+      "negative": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571
+      },
+      "positive": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571
+      }
+    }
+  },
+  "top_words": {
+    "negative": [
+      "negative_signal",
+      "weak",
+      "performance",
+      "movie",
+      "disappoint",
+      "dull",
+      "terrible",
+      "music"
+    ],
+    "positive": [
+      "positive_signal",
+      "movie",
+      "film",
+      "excellent",
+      "enjoyable",
+      "made",
+      "beautiful",
+      "ending"
+    ]
+  }
+}
